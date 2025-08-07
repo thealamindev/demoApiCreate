@@ -1,0 +1,19 @@
+{
+  "data": [
+    {
+      "id": "01",
+      " title": "MacBook Pro",
+      "price": 1000
+    },
+    {
+      "id": "02",
+      "title": "MacBook Air",
+      "price": 800
+    },
+    {
+      "id": "03",
+      "title": "iPhone 17Pro Max",
+      "price": 1500
+    }
+  ]
+}
